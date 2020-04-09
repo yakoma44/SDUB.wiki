@@ -1,5 +1,9 @@
 This project is striving for "self-documenting" code. To aid with this endeavor, a number of conventions are recommended (and enforced):
 
+**Github:**
+* Please don't work of the master branch, make your own branch instead
+* For branches, use the naming convention: "contributor/feature"
+
 **Naming:**
 
 * Use camelCasing for member variables, local variables, and parameters
