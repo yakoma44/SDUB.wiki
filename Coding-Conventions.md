@@ -20,7 +20,7 @@ vs
 ```csharp
 Function(input1,xy,someValue);
 ```
-For additional readability (and potentially better compiler optimizations), pull out complicated expressions into smaller sub-expressions. It's often better to write:
+* For additional readability (and potentially better compiler optimizations), pull out complicated expressions into smaller sub-expressions. It's often better to write:
 ```csharp
 int subValue = value1*value2 + 15;
 int Value = subValue + (10/3);
@@ -29,13 +29,16 @@ instead of:
 ```csharp
 int Value = (value1*value2 + 15) + (10/3);
 ```
-And that applies to long math statements as well (not to mention, it often helps the compiler better understand how to optimize the code)
 * Please make variables public if they might be useful to tweak within Unity's inspector
 
-Style:
+**Style:**
 
-Don't put spaces when using keywords that use parens: if(something), return(result);, etc.
-Open braces should always be at the beginning of the line after the statement that begins the block. Contents of the brace should be indented by 1 tab or 4 spaces. ALWAYS USE BRACES. THIS IS NOT OPTIONAL. See example below:
+* Don't put spaces when using keywords that use parens: 
+```csharp
+if(something), return(result);, etc.
+```
+* Open braces should always be at the beginning of the line after the statement that begins the block. Contents of the brace should be indented by 1 tab or 4 spaces. ALWAYS USE BRACES. THIS IS NOT OPTIONAL. See example below:
+```csharp
 if(someExpression)
 {
     DoSomething();
@@ -44,7 +47,9 @@ else
 {
     DoSomethingElse();
 }
-“case” statements should be indented from the switch statement, and should always use braces:
+```
+* “case” statements should be indented from the switch statement, and should always use braces:
+```csharp
 switch(someExpression) 
 {
     case 0:
@@ -63,8 +68,12 @@ switch(someExpression)
         DoAnotherThing(n);
     } break;
 }
-Labeling:
+```
 
-Try to label groups of code with comment summaries
-Comment unclear code, unfinished things, and the purposes of functions or various scopes. And mark off sections of code:
+**Labeling:**
+
+* Try to label groups of code with comment summaries
+* Comment unclear code, unfinished things, and the purposes of functions or various scopes. And mark off sections of code:
+```csharp
 // Label ///////////////////////////////////////// 
+```
