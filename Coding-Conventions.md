@@ -9,25 +9,29 @@ This project is striving for "self-documenting" code. To aid with this endeavor,
 
 **General:**
 
-Please keep complicated Object-Oriented features to a minimum! (Things like virtual functions, function overloading, tons of inheritance, etc.) They are almost always unnecessary, and usually make the code harder to read/understand, and slower to compile and execute
-Avoid abbreviations whenever you can stand it. It's definitely annoying to type stuff out all of the time, but it makes things more clear/readable for others
-Use spacing to indicate intended grouping when you can. For example, 36/2 + 5 shows that the 36/2 part happens first. In this example, it's obvious what would happen first, but it brings clarity in complicated scenarios. And if you typed something like 3 * 6+5 that lets others know that you probably intended something besides what you wrote (it's missing parentheses around the addition)
-Use spaces in general when you can as well, as it helps the reader parse what is going on. So:
+* Please keep complicated Object-Oriented features to a minimum! (Things like virtual functions, function overloading, tons of inheritance, etc.) They are almost always unnecessary, and usually make the code harder to read/understand, and slower to compile and execute
+* Avoid abbreviations whenever you can stand it. It's definitely annoying to type stuff out all of the time, but it makes things more clear/readable for others
+* Use spacing to indicate intended grouping when you can. For example, 36/2 + 5 shows that the 36/2 part happens first. In this example, it's obvious what would happen first, but it brings clarity in complicated scenarios. And if you typed something like 3 * 6+5 that lets others know that you probably intended something besides what you wrote (it's missing parentheses around the addition)
+* Use spaces in general when you can as well, as it helps the reader parse what is going on. So:
 ```csharp
 Function(input1, xy, someValue);
 ```
 vs
-
+```csharp
 Function(input1,xy,someValue);
+```
 For additional readability (and potentially better compiler optimizations), pull out complicated expressions into smaller sub-expressions. It's often better to write:
+```csharp
 int subValue = value1*value2 + 15;
 int Value = subValue + (10/3);
+```
 instead of:
-
+```csharp
 int Value = (value1*value2 + 15) + (10/3);
+```
 And that applies to long math statements as well (not to mention, it often helps the compiler better understand how to optimize the code)
+* Please make variables public if they might be useful to tweak within Unity's inspector
 
-Please make variables public if they might be useful to tweak within Unity's inspector
 Style:
 
 Don't put spaces when using keywords that use parens: if(something), return(result);, etc.
