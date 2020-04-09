@@ -37,10 +37,7 @@ int Value = (value1*value2 + 15) + (10/3);
 
 **Style:**
 
-* Don't put spaces when using keywords that use parens: 
-```csharp
-if(something), return(result);, etc.
-```
+* Don't put spaces when using keywords that use parens: `if(something)`, `return(result);`, etc.
 * Open braces should always be at the beginning of the line after the statement that begins the block. Contents of the brace should be indented by 1 tab or 4 spaces. ALWAYS USE BRACES. THIS IS NOT OPTIONAL. See example below:
 ```csharp
 if(someExpression)
