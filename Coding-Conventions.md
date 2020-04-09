@@ -1,18 +1,21 @@
 This project is striving for "self-documenting" code. To aid with this endeavor, a number of conventions are recommended (and enforced):
 
-Naming:
+**Naming:**
 
-Use camelCasing for member variables, local variables, and parameters
-Use PascalCasing for functions and class names
-Use CAPS_WITH_UNDERSCORES for consts and macros
-Use global before global variable names: globalMyVariable
-General:
+* Use camelCasing for member variables, local variables, and parameters
+* Use PascalCasing for functions and class names
+* Use CAPS_WITH_UNDERSCORES for consts and macros
+* Use global before global variable names: globalMyVariable
+
+**General:**
 
 Please keep complicated Object-Oriented features to a minimum! (Things like virtual functions, function overloading, tons of inheritance, etc.) They are almost always unnecessary, and usually make the code harder to read/understand, and slower to compile and execute
 Avoid abbreviations whenever you can stand it. It's definitely annoying to type stuff out all of the time, but it makes things more clear/readable for others
 Use spacing to indicate intended grouping when you can. For example, 36/2 + 5 shows that the 36/2 part happens first. In this example, it's obvious what would happen first, but it brings clarity in complicated scenarios. And if you typed something like 3 * 6+5 that lets others know that you probably intended something besides what you wrote (it's missing parentheses around the addition)
 Use spaces in general when you can as well, as it helps the reader parse what is going on. So:
+```csharp
 Function(input1, xy, someValue);
+```
 vs
 
 Function(input1,xy,someValue);
